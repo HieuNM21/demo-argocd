@@ -1,0 +1,6 @@
+apiVersion: v2
+name: platform-demo
+description: Minimal platform chart for local ArgoCD + Temporal + Vault demo
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
